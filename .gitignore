@@ -1,0 +1,15 @@
+__pycache__/
+
+*.pyc
+
+.env
+
+vector_db/
+
+data/processed/
+
+.venv/
+
+ollama_data/
+
+chroma_data/
