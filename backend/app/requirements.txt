@@ -8,3 +8,4 @@ pypdf
 requests
 ollama
 langchain-text-splitters
+mistral
